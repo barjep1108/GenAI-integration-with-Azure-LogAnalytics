@@ -1,0 +1,6 @@
+streamlit
+openai
+azure-identity
+azure-monitor-query
+python-dotenv
+pandas
